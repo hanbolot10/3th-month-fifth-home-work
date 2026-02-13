@@ -1,0 +1,27 @@
+
+
+
+body{
+    text-align: center;
+}
+
+
+
+.time-row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 30px;
+ 
+   
+}
+
+
+
+.time-item h2{
+    font-size: 36px;
+}
+
+.time-item span{
+     font-size: 22px;
+}
